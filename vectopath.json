@@ -2,6 +2,23 @@
 	"name": "Vectopath",
 	"slug": "vectopath",
 	"homepage": "https://github.com/Blazzzar/vectopath",
-	"channels": {},
-	"releases": []
+	"channels": {
+		"beta": {
+			"version": "1.4.0",
+			"requires": "5.8",
+			"tested": "6.8",
+			"requires_php": "7.4",
+			"download_url": "https://blazzzar.github.io/vectopath-updates/zips/vectopath-1.4.0.zip",
+			"sections": {
+				"changelog": "<h4>1.4.0</h4><p>Two additions to the tool: choose what in the picture gets traced (not only the dark areas), and choose black or white for what is written out.</p>"
+			}
+		}
+	},
+	"releases": [
+		{
+			"version": "1.4.0",
+			"released": "2026-12-22",
+			"download_url": "https://blazzzar.github.io/vectopath-updates/zips/vectopath-1.4.0.zip"
+		}
+	]
 }
