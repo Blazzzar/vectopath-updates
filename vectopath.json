@@ -1,20 +1,25 @@
 {
-	"name": "Vectopath",
+	"name": "Tracey",
 	"slug": "vectopath",
 	"homepage": "https://github.com/Blazzzar/vectopath",
 	"channels": {
 		"beta": {
-			"version": "1.4.1",
+			"version": "1.5.0",
 			"requires": "5.8",
 			"tested": "6.8",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/vectopath-updates/zips/vectopath-1.4.1.zip",
+			"download_url": "https://blazzzar.github.io/vectopath-updates/zips/vectopath-1.5.0.zip",
 			"sections": {
-				"changelog": "<h4>1.4.1</h4><p>Proof build: no changes to the tool; confirms that updates arrive through the channel.</p>"
+				"changelog": "<h4>1.5.0</h4><p>Vectopath is now called Tracey and lives at /tracey/. The old /vectopath/ address forwards there, and settings, password and saved projects carry over.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "1.5.0",
+			"released": "2026-12-22",
+			"download_url": "https://blazzzar.github.io/vectopath-updates/zips/vectopath-1.5.0.zip"
+		},
 		{
 			"version": "1.4.1",
 			"released": "2026-12-22",
