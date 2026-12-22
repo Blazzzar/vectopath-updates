@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/vectopath",
 	"channels": {
 		"beta": {
-			"version": "1.4.0",
+			"version": "1.4.1",
 			"requires": "5.8",
 			"tested": "6.8",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/vectopath-updates/zips/vectopath-1.4.0.zip",
+			"download_url": "https://blazzzar.github.io/vectopath-updates/zips/vectopath-1.4.1.zip",
 			"sections": {
-				"changelog": "<h4>1.4.0</h4><p>Two additions to the tool: choose what in the picture gets traced (not only the dark areas), and choose black or white for what is written out.</p>"
+				"changelog": "<h4>1.4.1</h4><p>Proof build: no changes to the tool; confirms that updates arrive through the channel.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "1.4.1",
+			"released": "2026-12-22",
+			"download_url": "https://blazzzar.github.io/vectopath-updates/zips/vectopath-1.4.1.zip"
+		},
 		{
 			"version": "1.4.0",
 			"released": "2026-12-22",
